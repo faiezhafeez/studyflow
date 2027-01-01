@@ -4,6 +4,13 @@ A calm, responsive study space: clear notes, highlights and bookmarks in a Study
 
 StudyFlow is a standalone project. It is not part of the AIOU Coaching repository or its GitHub Pages site.
 
+## Deploy
+
+GitHub Pages publishes the app from this repository:
+https://faiezhafeez.github.io/studyflow/
+
+Every push to `main` builds the app with `npm run build` and deploys `dist/` through GitHub Actions (`.github/workflows/deploy-pages.yml`). You can also run the workflow by hand from the Actions tab.
+
 ## Run
 
 ```bash

@@ -17,11 +17,13 @@ function ScrollReset() {
   return null;
 }
 
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/';
+
 export default function App() {
   return (
     <StudyProvider>
       <MotionConfig reducedMotion="user">
-        <BrowserRouter>
+        <BrowserRouter basename={basename}>
           <ScrollReset />
           <div className="flex min-h-dvh flex-col">
             <a
